@@ -1,5 +1,5 @@
 # Wifaq Platform
 
-A platform for managing cooperative training at KSU. Students get a compatibility score for each opportunity, with an explanation of how well their CV matches it.
+A smart platform that connects KSU students with the right cooperative training opportunities, with a compatibility score and an explanation for each one.
 
-Graduation Project (IS 498 / IS 499) Information Systems Department, King Saud University.
+Graduation Project (IS 498 / IS 499), Information Systems Department, King Saud University.
